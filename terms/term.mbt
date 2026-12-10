@@ -36,7 +36,7 @@ pub enum Term {
 pub extend Term with Eq::{not_equal, equal}
 
 ///|
-pub extend Term with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend Term with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend Term with Debug::{to_repr}

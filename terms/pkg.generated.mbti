@@ -31,19 +31,19 @@ pub fn Term::curry_eq(Self) -> Self
 pub fn Term::dest_abs(Self) -> (Self, Self)
 pub fn Term::dest_eq(Self) -> (Self, Self) raise
 pub fn Term::equal(Self, Self) -> Bool
+pub fn Term::ge(Self, Self) -> Bool
+pub fn Term::gt(Self, Self) -> Bool
 pub fn Term::inst(Self, @foundation.Subst[@types.Type, @types.Type]) -> Self
 pub fn Term::is_bool(Self) -> Bool
 pub fn Term::is_eq(Self) -> Bool
+pub fn Term::le(Self, Self) -> Bool
+pub fn Term::lt(Self, Self) -> Bool
 pub fn Term::match_term(Self, Self) -> (@foundation.Subst[Self, Self], @foundation.Subst[@types.Type, @types.Type]) raise
 pub fn Term::mk_abs(Self, Self) -> Self
 pub fn Term::mk_const(String, @types.Type) -> Self raise
 pub fn Term::mk_eq(Self, Self) -> Self
 pub fn Term::new_const(String, @types.Type) -> Self
 pub fn Term::not_equal(Self, Self) -> Bool
-pub fn Term::op_ge(Self, Self) -> Bool
-pub fn Term::op_gt(Self, Self) -> Bool
-pub fn Term::op_le(Self, Self) -> Bool
-pub fn Term::op_lt(Self, Self) -> Bool
 pub fn Term::output(Self, &Logger) -> Unit
 pub fn Term::pprint(Self) -> String
 pub fn Term::reset_table() -> Unit

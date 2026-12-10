@@ -29,7 +29,7 @@ pub enum Type {
 pub extend Type with Eq::{not_equal, equal}
 
 ///|
-pub extend Type with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend Type with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend Type with Debug::{to_repr}
